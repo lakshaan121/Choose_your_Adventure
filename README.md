@@ -15,10 +15,6 @@
 
 ---
 
-> 🔗 **Live demo:** _add link here_
-
----
-
 ## ✨ Features
 
 - 🎭 **Any theme, any story:** type a theme (fantasy, sci-fi, mystery...) and the LLM builds a full story tree.
